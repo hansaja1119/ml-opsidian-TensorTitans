@@ -1,5 +1,13 @@
 # Urban Planning Simulation Tool
 
+---
+
+## 📽 Demo
+
+🎥 [Watch Our Full Demo Video on YouTube](https://youtu.be/Qa5GprXtuq8)
+
+---
+
 ## Summary
 
 Complete end-to-end MLOps system for flood risk simulation with the following components:
